@@ -1,16 +1,21 @@
-## Hi there 👋
+## Привет, меня зовут Екатерина Антошина @kantoshina 👋
 
-<!--
-**kantoshina/kantoshina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science - это та область, в которой я реализовываю свою тягу к качественной и творческой, и в то же время разумной и полезной деятельности.
 
-Here are some ideas to get you started:
+🎓 Закончила бакалавриат, магистратуру и аспирантуру по теоретической информатике.
+🎓 Старший преподаватель в университете.
+🎓 Прошла обучение в ЯндексПрактикуме по направлению "Специалист по Data Science".
+🌱 Развиваюсь самостоятельно через любые доступные источники знаний и в ML-соревнованиях на ODS.AI
+✅ Ищу работу в DS!)
+📫 e-mail: kantoshina@yandex.ru
+✈️ TG: @kantoshina
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Технологии и инструменты:
+
+- Python для анализа данных и ML (pandas, sklearn, catboost, xgboost, lightgbm, phik, column transformer, pipeline, numpy, polars и пр.),
+- визуализация (matplotlib, seaborn и пр.),
+- работа с текстами (nltk, spacy, wordnet, BERT),
+- временными рядами (statsmodels, начальное знакомство с теор.частью ARIMA),
+- изображениями,
+- A/B-тестированием.
+- SQL.
