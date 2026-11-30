@@ -1,65 +1,74 @@
 # 👋 Привет! Меня зовут Екатерина Антошина
 
-## Data Scientist
+## Я - аналитик данных
 
-Реализую проекты в области анализа данных, машинного обучения, генеративных языковых моделей и анализа временных рядов. Постоянно развиваю свои навыки и изучаю современные подходы и инструменты.
+Работаю с данными в Python и SQL: проверка гипотез, статистика, прогнозные модели. Есть практический опыт с Яндекс.Директом — выгрузки, разбор структуры и семантики признаков. Сейчас исследую, связана ли выгода в заголовке с CTR, с учётом интента запроса. Развиваюсь в ML, временных рядах и NLP (включая локальные LLM).
 
----
-
-## 🎓 Образование
-
-- Бакалавр и магистр (диплом с отличием) по направлению «Фундаментальная информатика и информационные технологии»  
-- Аспирантура: «Исследователь. Преподаватель-исследователь» по computer science  
-- Специалист по Data Science — [подробнее](https://drive.google.com/file/d/1WHy64-FZmMrB6oBv7EtAlyWiDbuPDhaq/view)
-
-##  Дипломы и сертификаты
-- Соревнование AVITO ML CUP 2025 (рекомендательные системы) — [диплом участника](https://drive.google.com/file/d/12oFhQOjBPcK5qRjh0HQhY_UjWmDKcNAY/view)
-- AB Week 2025 от Школы анализа данных (ШАД) — [сертификат](https://lyceum.s3.yandex.net/2025/ab_week/regular/Антошина_Екатерина.pdf)
+Использую современные подходы:
+- проверка статистической значимости, работа с разреженными данными и малыми выборками, выделение сегментов,
+- прогнозы: классические модели машинного обучения (ML) + временные ряды,
+- локальные LLM модели для работы с текстами и оптимизации ручной проверки,
+- AI агенты.
 
 ---
 
 ## 🛠️ Навыки и технологии
 
-**Языки программирования:** Python, SQL  
-**Анализ данных:** pandas, numpy, polars, scipy  
-**Визуализация:** matplotlib, seaborn, plotly  
-**Машинное обучение:** scikit-learn, catboost, xgboost, lightgbm, phik, pipeline  
-**Глубокое обучение:** PyTorch, TensorFlow, Keras  
-**Обработка текстов:** Hugging Face Transformers, BERT, spaCy, NLTK  
-**Компьютерное зрение:** ResNet, YOLO  
-**Временные ряды:** statsmodels, ARIMA, Prophet  
+- **Языки программирования:** Python, SQL (PostgreSQL), R
+- **Инструменты и среда**: VS Code, DBeaver, Jupyter Notebook, Metabase, Excel / Google Sheets, Git / GitHub, базово Airflow и Docker
+- **Статистика и A/B-тестирование**: scipy; расчёт p-value, доверительных интервалов, OR, MDE, проверка гипотез
+- **Анализ данных:** pandas, numpy, polars; SQL — join, CTE, оконные функции, агрегации
+- **Маркетинговые данные**: Яндекс.Директ — выгрузки и обработка, разбор структуры и семантики признаков, сравнение CTR между группами (OR, Wilson CI) на разреженных данных
+- **Визуализация и BI**: Metabase, matplotlib, seaborn, plotly
+- **Машинное обучение**: scikit-learn, catboost, xgboost, lightgbm, SHAP, phik; pipelines, кросс-валидация, подбор гиперпараметров, feature engineering
+- **Временные ряды**: statsmodels, ARIMA; декомпозиция, лаги, кросс-валидация временных рядов
+- **Обработка текстов (NLP)**: Hugging Face Transformers, BERT, spaCy, NLTK, TF-IDF
+- **Локальные LLM и AI-агенты**: ollama, LangChain; работа с локальными/opensource-моделями, организация агентов
+
+---
+
+## 🎓 Образование
+
+- Аспирантура: «Исследователь. Преподаватель-исследователь» по computer science  
+- Бакалавр и магистр (диплом с отличием) по направлению «Фундаментальная информатика и информационные технологии»  
+- Специалист по Data Science — [подробнее](https://drive.google.com/file/d/1WHy64-FZmMrB6oBv7EtAlyWiDbuPDhaq/view)
+- AB Week 2025 от Школы анализа данных (ШАД) 
+- AI в аналитике от Школы анализа данных (ШАД)
+
+
+##  Дипломы и сертификаты
+
+- AB Week 2025 от Школы анализа данных (ШАД) — [сертификат](https://lyceum.s3.yandex.net/2025/ab_week/regular/Антошина_Екатерина.pdf)
+- Соревнование AVITO ML CUP 2025 (рекомендательные системы) — [диплом участника](https://drive.google.com/file/d/12oFhQOjBPcK5qRjh0HQhY_UjWmDKcNAY/view)
+
 
 ---
 
 ## 📚 Теоретическая база
 
-- Математические основы классического ML  
 - Анализ данных и A/B тестирование
 - Статистика и теория вероятностей 
 - Комбинаторика 
+- Математические основы классического ML
 - Алгоритмы и анализ сложности
-- Линейная алгебра и оптимизация 
+- Разработка с использованием локальных/opensource LLM
+- Организация работы AI агентов, безопасность
 
 ---
 
 ## 🚀 Проекты
 
 📌 В процессе наполнения.  
-🔗 Все проекты: [Practicum_projects](https://github.com/kantoshina/Practicum_projects)
+🔗 Учебные проекты: [Practicum_projects](https://github.com/kantoshina/Practicum_projects)
 
 | Название проекта | Описание | Тематика | Навыки и подходы | Библиотеки |
 |------------------|----------|----------|------------------|------------|
 | [Предсказание оттока клиентов](https://github.com/kantoshina/Practicum_projects/tree/main/final_project) | Предсказание оттока клиентов телеком-компании. | ML | EDA, работа с сырыми данными, feature engineering, pipelines, подбор гиперпараметров | pandas, sklearn, lightgbm, catboost, xgboost |
 | [Выявление токсичных комментариев](https://github.com/kantoshina/Practicum_projects/tree/main/toxic_comments_detection) | Классификация комментариев с использованием BERT. | NLP | NLP, очистка текста, TF-IDF, BERT, дисбаланс классов | nltk, transformers, torch, spacy, sklearn |
 | [Прогноз заказов такси](https://github.com/kantoshina/Practicum_projects/tree/main/time_series_taxi) | Прогноз количества заказов такси на следующий час. | Time Series | Time series, декомпозиция, лаги, регрессия, кроссвалидация временных рядов | statsmodels, sklearn, lightgbm |
-| [HR-аналитика](https://github.com/kantoshina/Practicum_projects/tree/main/hr_prediction) | Предсказание увольнения и уровня удовлетворенности сотрудников. | ML | EDA, классификация, регрессия, SHAP | pandas, sklearn, seaborn, shap |
-| [Оценка стоимости автомобилей](https://github.com/kantoshina/Practicum_projects/tree/main/car_price_prediction) | Модель оценки рыночной стоимости авто. | ML | EDA, регрессия, кроссвалидация, эксперименты с признаками | pandas, sklearn, catboost, lightgbm |
-| [Определение возраста по фото](https://github.com/kantoshina/Practicum_projects/tree/main/cv_age_prediction) | Определение возраста по изображению лица. | CV | CV, ResNet50, transfer learning, регрессия | TensorFlow, Keras, OpenCV |
-| [Анализ продаж видеоигр](https://github.com/kantoshina/Practicum_projects/tree/main/data_analytics_game_sales) | Анализ факторов, влияющих на продажи игр. | Data Analysis | Аналитика, визуализация, проверка гипотез | pandas, matplotlib, scipy |
-| [Прогноз удоя коров и вкуса молока](https://github.com/kantoshina/Practicum_projects/tree/main/cows_and_linear_models) | Прогноз удоя и вероятности вкусного молока. | Data Analysis, ML | Анализ данных, линейные прогнозные модели, доверительные интервалы | pandas, sklearn, matplotlib |
 
 ---
 
 ### Контакты
-📫 e-mail: kantoshina@yandex.ru<br>
+📫 e-mail: ekanto.work@yandex.ru<br>
 ✈️ TG: [@kantoshina](https://t.me/kantoshina)
